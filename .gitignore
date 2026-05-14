@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.DS_Store
+
+# Artifacts
+models/*.pkl
+models/*.pt
+models/*.json
+mlruns/
+mlflow.db
+data/*.csv
+data/stream/*.jsonl
+ops/metrics.jsonl
+!data/.gitkeep
+!data/stream/.gitkeep
+
+# IDE
+.vscode/
+.idea/
